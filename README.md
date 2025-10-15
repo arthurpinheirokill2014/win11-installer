@@ -1,4 +1,4 @@
-# Windows 11
+# Windows 11 (Atualização)
 | Componente | Requisito Mínimo | Notas |
 | :--- | :--- | :--- |
 | **Processador** | 1 GHz ou mais rápido | 2 ou mais núcleos, compatível com 64 bits |
